@@ -1,6 +1,6 @@
 # Skills
 
-My Claude Code skills. Each skill is one `SKILL.md` file in `skills/<name>/`.
+Some of my Claude Code skills. Each skill is one `SKILL.md` file in `skills/<name>/`.
 
 ## Install
 
