@@ -6,13 +6,13 @@ description: Write a pull request body for the current branch. Use when asked to
 Write a PR body for the current branch.
 
 1. Read the diff against the PR base. If a PR exists, read its current body.
-2. If the diff changes a submodule pointer, read the companion submodule PR.
+2. If the diff changes the `packages/common` pointer, read the companion common PR.
 3. Fill in the template below. Add a section if clearly important or useful.
 
 ## Template
 
 ````markdown
-<submodule PR link>
+<common PR link>
 
 ### What
 
@@ -35,7 +35,7 @@ Write a PR body for the current branch.
 
 ## Rules
 
-- Submodule link: leave it out when the PR does not change any.
+- Common link: leave it out when the PR does not change `packages/common`.
 - What: leave out the bullets when there is nothing to note.
 - Changes: show the shape of the change, not a file-by-file list. Use only the views that help, in the order that is easiest to follow: a GraphQL schema or database table change, a key type, pseudocode for the changed logic, a component tree, a call tree or a file layout. Leave out the section for a small change.
 - Use a `diff` block when the shape exists already. Show the full block when most of it is new. Keep only the lines needed to make the point.
