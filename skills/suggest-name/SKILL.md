@@ -1,5 +1,5 @@
 ---
-name: name-suggest
+name: suggest-name
 description: Suggest better names for an identifier. Use when asked for a better or alternative name. The argument is the identifier and any wishes for the name.
 ---
 
