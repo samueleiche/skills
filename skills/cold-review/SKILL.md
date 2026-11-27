@@ -18,7 +18,7 @@ The first argument can be a target. If there is none, the target is `branch`. Th
 | PR URL or number | The PR head from its merge base with the base branch |
 
 - The base branch is the base of the PR. For the target `branch`, it is the base of the open PR of the current branch. If there is no PR, it is the default branch. Fetch it and use the remote branch, not the local one.
-- For a PR, compare the head commit of the PR with the local `HEAD`. If they are different, say so and stop. The reviewers read the repo for context and would read the wrong code. Make the PR diff with local git, because `gh pr diff` shows only the pointer of a submodule.
+- For a PR, fetch `refs/pull/<n>/head` and the base branch. Do not check out and do not change the index. If the local `HEAD` is the PR head, the reviewers read the working tree. If not, they read the code at the PR head from git (see the reviewer rules). If the fetch fails, say so and stop. Make the PR diff with local git, because `gh pr diff` shows only the pointer of a submodule.
 - A submodule shows its changed code, not only a new pointer. This includes the work in the submodule that is not committed and its untracked files. Use paths from the repo root.
 - Untracked files include each file in a new directory.
 - Do not change the index to make the diff.
@@ -30,11 +30,12 @@ The first argument can be a target. If there is none, the target is `branch`. Th
 - Do not take requirements from this conversation. It holds the reasoning of the builder.
 - For a PR, do not read the description, the reviews or the comments before the overview. They hold the reasoning of the author.
 - Repo rules: the paths of `AGENTS.md`, `CLAUDE.md`, the docs they point to, and my memory files `feedback_*.md`. Pass the paths, not a summary. Pass a `project_*.md` memory file only when I name it. These files can hold the reasoning of the current task.
+- When the reviewers read from git, pass the repo rules at the head (`<head>:AGENTS.md`). The memory files stay local paths.
 
 ## Reviewers
 
 - Start the three reviewers as new `general-purpose` subagents in one message. Never use `fork`.
-- The brief has only: the header, the requirements word for word, the path of the diff file, the excluded paths, the paths of the repo rules, the reviewer rules, the rubric of the reviewer and the output format.
+- The brief has only: the header, the requirements word for word, the head and merge base commits, the path of the diff file, the excluded paths, the paths of the repo rules, the reviewer rules, the rubric of the reviewer and the output format.
 - The Architect gets all the repo rule paths. Security and QA get only the root `AGENTS.md` and `CLAUDE.md`.
 - Do not tell a reviewer what the change does, why, what was tried, or where to look. Do not summarize the diff.
 - If a reviewer fails or returns nothing, start it one more time. If it fails again, continue and say so in the overview.
@@ -46,6 +47,7 @@ The first argument can be a target. If there is none, the target is `branch`. Th
 ### Reviewer rules
 
 - Read the repo for context. Do not edit, stage or commit anything. Do not run tests, builds or the app.
+- If the local `HEAD` is not the head of the diff, read the code with `git show <head>:<path>` and search with `git grep <pattern> <head> -- <paths>`. Never read source code from the working tree. Use the merge base for the baseline.
 - The excluded paths are in the change but not in the diff file. Do not review their content. Report a path that the change should not touch.
 - A problem that was there before the diff gets the label `pre-existing` and keeps its real severity.
 
