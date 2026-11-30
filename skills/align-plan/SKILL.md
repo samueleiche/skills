@@ -1,6 +1,6 @@
 ---
 name: align-plan
-description: State the assumptions, decisions and doubts behind a plan, decision, or idea as firm claims, each with a recommended resolution and alternatives, until there is common ground. Use when the user wants to stress-test their thinking, or uses any 'align' trigger phrases.
+description: Align with the user on a plan before any work starts. States the assumptions, decisions and doubts behind a plan, decision or idea as firm claims, each with a recommended resolution and alternatives, until there is common ground. Use when the user wants to align on a plan or stress-test their thinking, or uses an 'align' or 'grill' trigger phrase.
 metadata:
   credits:
     skill: grilling
