@@ -12,14 +12,15 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 | [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR |
 | [pr-description](skills/pr-description/SKILL.md) | Writes a PR body |
 | [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names |
-| [sam](skills/sam/SKILL.md) | My tooling and coding conventions, updated as I go |
+| [sam](skills/sam/SKILL.md) | My coding, writing and skill conventions, updated as I go |
 
 ## Install
 
 Copy or link a skill folder into `~/.claude/skills/` for all projects, or into `.claude/skills/` of one project. Then run it as `/<name>`, for example `/pr-review <PR URL>`.
 
-
 ## My Principles
 
 - **Low-level.** Simple and clear direction is more flexible than rigid directives. Overly comprehensive skills can hurt more than they help. Give the agent freedom when multiple approaches are valid.
 - **Shareable.** A low-level skill stands on its own, is easy to reuse and adapt, and stays up to date. Project-specific context lives in separate files, referenced in a line or two, so it is easy to swap or update.
+
+New skills follow [skill-style](skills/sam/references/skill-style.md).

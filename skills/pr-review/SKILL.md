@@ -12,10 +12,16 @@ Before you look for findings, read the PR description, the test plan and all rev
 
 In this order:
 
-1. Bugs: wrong results, races, regressions, missing loading or error states.
-2. Behaviour changes outside the module of the PR.
-3. Breaks of the repo rules: `AGENTS.md`, `CLAUDE.md` and the docs they point to.
-4. My code preferences, where you know them.
+1. Bugs: wrong results, edge cases, races, regressions, missing loading or error states.
+2. Security: missing permission checks, unescaped input.
+3. Behaviour changes outside the module of the PR.
+4. Performance: requests or queries in a loop, work that grows with the size of the data.
+5. Complexity and scalability: more code or abstractions than the change needs, logic that already exists elsewhere, and structure that makes the next change hard, such as a module with more than one job or one behaviour spread over many files.
+6. Scope: changes that the description does not explain, and claims in it that the diff does not deliver.
+7. Missing tests for changed behaviour.
+8. Breaks of the repo rules: `AGENTS.md`, `CLAUDE.md` and the docs they point to.
+9. Leftovers: debug code, dead code, commented-out code.
+10. My code preferences, where you know them.
 
 Compare each finding with the base branch and state the baseline. Drop a finding that a comment confirms as intended, or that a thread already reports and the code fixes. Label each finding as a bug, a behaviour change or a nit. Do not present a nit as a bug. For a UI behaviour, ask if it makes sense for the user in that view before you call it a problem.
 

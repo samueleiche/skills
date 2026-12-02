@@ -2,12 +2,12 @@
 
 ## Conventions
 
-- Always `<script setup lang="ts">` for new components.
-- Prefer `shallowRef()` instead of `ref()`. 
+- Use `<script setup lang="ts">` for new components.
+- Prefer `shallowRef()` over `ref()`.
 
 ## Props
 
-Set defaults with the reactive props destructure. Do not use `withDefaults`. Destructure only the props that have defaults.
+Set defaults with the reactive props destructure. Destructure only the props that have defaults.
 
 ```ts
 const { rows = [], ...props } = defineProps<{
