@@ -28,3 +28,4 @@ Read the reference for the topic you work on.
 | Vue | Script setup, shallowRef, props, template refs, templates | [vue](references/vue.md) |
 | Code Comments | When to write a comment and what to leave out | [code-comments](references/code-comments.md) |
 | Writing | No preambles, Simplified Technical English, choices | [writing](references/writing.md) |
+| Skill Style | How to write an Agent Skill: frontmatter, body, references | [skill-style](references/skill-style.md) |
