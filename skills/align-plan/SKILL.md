@@ -2,10 +2,7 @@
 name: align-plan
 description: Align with the user on a plan before any work starts. States the assumptions, decisions and doubts behind a plan, decision or idea as firm claims, each with a recommended resolution and alternatives, until there is common ground. Use when the user wants to align on a plan or stress-test their thinking, or uses an 'align' or 'grill' trigger phrase.
 metadata:
-  credits:
-    skill: grilling
-    author: Matt Pocock
-    url: "https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md"
+  source: Adapted from https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md
 ---
 
 Reach a shared understanding with the user by stating what you assume, what you would decide, and what you doubt. Ask no questions. Map this as a **design tree**: every decision branches into the decisions that hang off it.
