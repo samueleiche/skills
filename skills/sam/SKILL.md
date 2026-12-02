@@ -26,5 +26,5 @@ Read the reference for the topic you work on.
 |-------|-------------|-----------|
 | Code Style | Equality | [code-style](references/code-style.md) |
 | Vue | Script setup, shallowRef, props, template refs, templates | [vue](references/vue.md) |
-| Comments | When to write a comment and what to leave out | [comments](references/comments.md) |
+| Code Comments | When to write a comment and what to leave out | [code-comments](references/code-comments.md) |
 | Writing | No preambles, Simplified Technical English, choices | [writing](references/writing.md) |
