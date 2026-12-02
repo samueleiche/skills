@@ -5,7 +5,7 @@ description: Review the structural health of the feature that a diff touches (bo
 
 The goal is a codebase that is easy to make changes in.
 
-Review the structural health of the feature that this diff touches. This diff is one slice of a feature that will grow, so judge the structure by how well it will take the next changes, not only by how it fits today. Do not review correctness. Read all files in the feature folder, not only the changed lines.
+Review the structural health of the feature that this diff touches. This diff is one step of a feature that will grow, so judge the structure by how well it will take the next changes, not only by how it fits today. Do not review correctness. Read all files in the feature folder, not only the changed lines.
 
 Before you judge a name, read what the file does. Do not assume that an existing name is correct.
 
