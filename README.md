@@ -2,7 +2,17 @@
 
 A collection of Agent Skills, generated or handcrafted, that reflect my experience and preferences. Experimental, unpolished and not fully tested.
 
-[`skills/sam`](skills/sam/SKILL.md) holds my opinionated tooling and coding conventions, an ongoing collection that I update as I go.
+## Skills
+
+| Skill | What it does |
+|-------|--------------|
+| [align-plan](skills/align-plan/SKILL.md) | Aligns on a plan before any work starts, with each assumption, decision and doubt as a firm claim to accept or reject |
+| [align-struct](skills/align-struct/SKILL.md) | Reviews the structural health of a feature against the goal of the plan, and proposes terms and a file tree |
+| [cold-review](skills/cold-review/SKILL.md) | Reviews a diff against the requirements with independent architect, security and QA agents |
+| [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR, with an overview first and then one finding per turn |
+| [pr-description](skills/pr-description/SKILL.md) | Writes a PR body for the current branch |
+| [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names for an identifier |
+| [sam](skills/sam/SKILL.md) | My opinionated tooling and coding conventions, an ongoing collection that I update as I go |
 
 ## Install
 
