@@ -2,6 +2,8 @@
 
 A collection of Agent Skills, generated or handcrafted, that reflect my experience and preferences. Experimental, unpolished and not fully tested.
 
+[`skills/sam`](skills/sam/SKILL.md) holds my opinionated tooling and coding conventions, an ongoing collection that I update as I go.
+
 ## Install
 
 Copy or link a skill folder into `~/.claude/skills/` for all projects, or into `.claude/skills/` of one project. Then run it as `/<name>`, for example `/pr-review <PR URL>`.
