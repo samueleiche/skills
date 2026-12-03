@@ -19,6 +19,8 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 
 Copy or link a skill folder into `~/.claude/skills/` for all projects, or into `.claude/skills/` of one project. Then run it as `/<name>`, for example `/pr-review <PR URL>`.
 
+To link all skills into `~/.claude/skills/`, run `npm run link-skills`, or `npm run link-skills -- <folder>` for another folder. Run it again after you add a skill.
+
 ## My Principles
 
 - **Low-level.** Simple and clear direction is more flexible than rigid directives. Overly comprehensive skills can hurt more than they help. Give the agent freedom when multiple approaches are valid.

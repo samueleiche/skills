@@ -1,0 +1,11 @@
+{
+  "name": "skills-by-sam",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "link-skills": "node scripts/link-skills.js"
+  }
+}
