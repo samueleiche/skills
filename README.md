@@ -19,7 +19,7 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 
 Copy or link a skill folder into `~/.claude/skills/` for all projects, or into `.claude/skills/` of one project. Then run it as `/<name>`, for example `/pr-review <PR URL>`.
 
-To link all skills into `~/.claude/skills/`, run `npm run link-skills`, or `npm run link-skills -- <folder>` for another folder. Run it again after you add a skill.
+To link all skills into `~/.claude/skills/`, run `npm run link-skills`, or `npm run link-skills -- <folder>` for another folder. Run it again after you add, rename or remove a skill.
 
 ## My Principles
 
