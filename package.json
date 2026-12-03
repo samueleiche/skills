@@ -2,9 +2,6 @@
   "name": "skills-by-sam",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=22.18"
-  },
   "scripts": {
     "link-skills": "node scripts/link-skills.ts",
     "type-check": "tsc"
