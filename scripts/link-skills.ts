@@ -6,28 +6,28 @@ import process from 'node:process'
 const root = join(import.meta.dirname, '..')
 const skillsDir = join(root, 'skills')
 
-function expandHome(path) {
+function expandHome(path: string): string {
   return path.replace(/^~(?=$|[/\\])/, homedir())
 }
 
-function getTargetDir(arg) {
+function getTargetDir(arg?: string): string {
   return arg
     ? resolve(expandHome(arg))
     : join(homedir(), '.claude', 'skills')
 }
 
-function getSkillNames() {
+function getSkillNames(): string[] {
   return readdirSync(skillsDir, { withFileTypes: true })
     .filter(entry => entry.isDirectory() && existsSync(join(skillsDir, entry.name, 'SKILL.md')))
     .map(entry => entry.name)
 }
 
-function isInsideDir(dir, path) {
+function isInsideDir(dir: string, path: string): boolean {
   const pathFromDir = relative(dir, path)
   return pathFromDir !== '' && !pathFromDir.startsWith('..') && !isAbsolute(pathFromDir)
 }
 
-function isStaleLink(link) {
+function isStaleLink(link: string): boolean {
   const target = resolve(dirname(link), readlinkSync(link))
   return isInsideDir(skillsDir, target) && !existsSync(target)
 }
@@ -35,7 +35,7 @@ function isStaleLink(link) {
 /**
  * Remove links to skills that no longer exist in this repo. Other links and folders stay.
  */
-function removeStaleLinks(targetDir) {
+function removeStaleLinks(targetDir: string): void {
   for (const entry of readdirSync(targetDir, { withFileTypes: true })) {
     const link = join(targetDir, entry.name)
     if (!entry.isSymbolicLink() || !isStaleLink(link))
@@ -52,7 +52,7 @@ function removeStaleLinks(targetDir) {
   }
 }
 
-function linkSkills(targetDir) {
+function linkSkills(targetDir: string): void {
   for (const name of getSkillNames()) {
     const link = join(targetDir, name)
     if (lstatSync(link, { throwIfNoEntry: false })) {
@@ -72,7 +72,7 @@ function linkSkills(targetDir) {
   }
 }
 
-function run() {
+function run(): void {
   const targetDir = getTargetDir(process.argv[2])
   mkdirSync(targetDir, { recursive: true })
   removeStaleLinks(targetDir)

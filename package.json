@@ -3,9 +3,14 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.11"
+    "node": ">=22.18"
   },
   "scripts": {
-    "link-skills": "node scripts/link-skills.js"
+    "link-skills": "node scripts/link-skills.ts",
+    "type-check": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   }
 }
