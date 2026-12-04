@@ -1,6 +1,6 @@
 ---
 name: sam
-description: Sam's opinionated conventions for TypeScript and Vue code, code comments, writing and Agent Skills. Use when writing code, text or skills that should follow Sam's preferences.
+description: Sam's opinionated conventions for TypeScript and Vue code, code comments, writing and Agent Skills. Use when you write, change or review TypeScript, Vue components, composables, Pinia stores or their tests, when you write code comments or docs, or when you write a skill.
 metadata:
   author: Sam
   version: "2026.12.02"
