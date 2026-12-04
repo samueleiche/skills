@@ -1,30 +1,7 @@
 # Vue
 
-## Conventions
+## Quick Reference
 
-- Use `<script setup lang="ts">` for new components.
-- Prefer `shallowRef()` over `ref()`.
-
-## Props
-
-Set defaults with the reactive props destructure. Destructure only the props that have defaults.
-
-```ts
-const { rows = [], ...props } = defineProps<{
-	rows?: readonly Row[]
-	loading?: boolean
-}>()
-```
-
-## Template refs
-
-Use `useTemplateRef`. The variable has the `Ref` suffix. The template attribute does not.
-
-```ts
-const addModalRef = useTemplateRef('addModal') // <Modal ref="addModal" />
-```
-
-## Templates
-
-- Add a blank line between sibling blocks that are different parts of the layout. Add no blank line between siblings of the same kind.
-- Keep a self-closing element without content on one line.
+- Script, template and style of a component: [sfc](vue/sfc.md).
+- Tests for Pinia stores and composables: [testing](vue/testing.md).
+- Debugging renders and watchers: [debugging](vue/debugging.md).
