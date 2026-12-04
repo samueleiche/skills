@@ -9,10 +9,10 @@
 
 ```ts
 onRenderTriggered((event) => {
-	console.log(event.key, event.type, event.target)
+  console.log(event.key, event.type, event.target)
 })
 
 const visibleRows = computed(() => rows.filter((row) => row.isVisible), {
-	onTrigger: (event) => console.log(event.key, event.type),
+  onTrigger: (event) => console.log(event.key, event.type),
 })
 ```

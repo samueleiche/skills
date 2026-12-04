@@ -8,39 +8,39 @@
 ```ts
 // SearchField.test.ts
 it('searches with the query', async () => {
-	const wrapper = mount(SearchField, {
-		global: {
-			plugins: [
-				createTestingPinia({
-					initialState: { search: { recentQueries: ['crane'] } },
-				}),
-			],
-		},
-	})
-	const searchStore = useSearchStore()
+  const wrapper = mount(SearchField, {
+    global: {
+      plugins: [
+        createTestingPinia({
+          initialState: { search: { recentQueries: ['crane'] } },
+        }),
+      ],
+    },
+  })
+  const searchStore = useSearchStore()
 
-	await wrapper.find('[data-test="search-input"]').setValue('crane')
-	await wrapper.find('[data-test="search-button"]').trigger('click')
+  await wrapper.find('[data-test="search-input"]').setValue('crane')
+  await wrapper.find('[data-test="search-button"]').trigger('click')
 
-	expect(searchStore.search).toHaveBeenCalledWith('crane')
+  expect(searchStore.search).toHaveBeenCalledWith('crane')
 })
 ```
 
 ```ts
 // useSearchStore.test.ts
 describe('useSearchStore', () => {
-	beforeEach(() => {
-		setActivePinia(createPinia())
-	})
+  beforeEach(() => {
+    setActivePinia(createPinia())
+  })
 
-	it('clears the recent queries', () => {
-		const searchStore = useSearchStore()
-		searchStore.recentQueries = ['crane']
+  it('clears the recent queries', () => {
+    const searchStore = useSearchStore()
+    searchStore.recentQueries = ['crane']
 
-		searchStore.clearRecentQueries()
+    searchStore.clearRecentQueries()
 
-		expect(searchStore.recentQueries).toEqual([])
-	})
+    expect(searchStore.recentQueries).toEqual([])
+  })
 })
 ```
 
@@ -54,24 +54,24 @@ describe('useSearchStore', () => {
 import { createApp } from 'vue'
 
 export function withSetup<T>(composable: () => T, options: { provide?: Record<string | symbol, unknown> } = {}) {
-	const { provide = {} } = options
-	let result!: T
+  const { provide = {} } = options
+  let result!: T
 
-	const app = createApp({
-		setup() {
-			result = composable()
+  const app = createApp({
+    setup() {
+      result = composable()
 
-			return () => {}
-		},
-	})
+      return () => {}
+    },
+  })
 
-	for (const key of Reflect.ownKeys(provide)) {
-		app.provide(key, provide[key])
-	}
+  for (const key of Reflect.ownKeys(provide)) {
+    app.provide(key, provide[key])
+  }
 
-	app.mount(document.createElement('div'))
+  app.mount(document.createElement('div'))
 
-	return { result, testApp: app }
+  return { result, testApp: app }
 }
 ```
 
@@ -84,26 +84,26 @@ import { withSetup } from './test-utils'
 import { useFetch } from './useFetch'
 
 describe('useFetch', () => {
-	let app: App | undefined
-	const mockApiClient = { get: vi.fn() }
+  let app: App | undefined
+  const mockApiClient = { get: vi.fn() }
 
-	afterEach(() => {
-		app?.unmount()
-	})
+  afterEach(() => {
+    app?.unmount()
+  })
 
-	it('fetches data on mount', async () => {
-		mockApiClient.get.mockResolvedValue({ data: { id: 1, name: 'Test' } })
+  it('fetches data on mount', async () => {
+    mockApiClient.get.mockResolvedValue({ data: { id: 1, name: 'Test' } })
 
-		const { result, testApp } = withSetup(() => useFetch('/api/test'), {
-			provide: { apiClient: mockApiClient },
-		})
-		app = testApp
+    const { result, testApp } = withSetup(() => useFetch('/api/test'), {
+      provide: { apiClient: mockApiClient },
+    })
+    app = testApp
 
-		await flushPromises()
+    await flushPromises()
 
-		expect(result.data.value).toEqual({ id: 1, name: 'Test' })
-		expect(result.loading.value).toBe(false)
-		expect(result.error.value).toBeNull()
-	})
+    expect(result.data.value).toEqual({ id: 1, name: 'Test' })
+    expect(result.loading.value).toBe(false)
+    expect(result.error.value).toBeNull()
+  })
 })
 ```

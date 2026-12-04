@@ -13,9 +13,9 @@ Write a component as one `.vue` file in the order script, template, style.
 ```vue
 <script setup lang="ts">
 const { rows = [] } = defineProps<{
-	title: string
-	rows?: readonly Row[]
-	loading?: boolean
+  title: string
+  rows?: readonly Row[]
+  loading?: boolean
 }>()
 
 const model = defineModel<string[]>('selectedIds', { default: () => [] }) // returns a writable ref
@@ -36,29 +36,29 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
 
 ```vue
 <template>
-	<div class="milestone">
-		<Icon name="check" size="20" />
+  <div class="milestone">
+    <Icon name="check" size="20" />
 
-		<div class="milestone__text">
-			<div class="milestone__title">
-				{{ title }}
-			</div>
-			<input
-				v-model="query"
-				class="milestone__search"
-			/>
-		</div>
+    <div class="milestone__text">
+      <div class="milestone__title">
+        {{ title }}
+      </div>
+      <input
+        v-model="query"
+        class="milestone__search"
+      />
+    </div>
 
-		<div
-			v-for="row in rows"
-			:key="row.id"
-			class="milestone__row"
-		>
-			{{ row.name }}
-		</div>
+    <div
+      v-for="row in rows"
+      :key="row.id"
+      class="milestone__row"
+    >
+      {{ row.name }}
+    </div>
 
-		<Modal ref="modal" />
-	</div>
+    <Modal ref="modal" />
+  </div>
 </template>
 ```
 
@@ -69,11 +69,11 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
 ```vue
 <style lang="scss" scoped>
 .milestone__title {
-	font-weight: 600;
+  font-weight: 600;
 
-	&:hover {
-		color: var(--primary);
-	}
+  &:hover {
+    color: var(--primary);
+  }
 }
 </style>
 ```
