@@ -31,6 +31,7 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
 - Put text on its own line inside a block element. Text inside an inline element, such as `<strong>`, `<em>` or `<a>`, can stay on the same line.
 - Add a blank line between sibling blocks that are different parts of the layout. Add no blank line between siblings of the same kind.
 - Keep a self-closing element without content on one line.
+- Start the name of a handler bound in the template with `on`, then the event: `@click="onClick"`, `@select="onSelect"`.
 - Use `v-html` only for trusted content. Never use it for content from users.
 - Use `v-show` for an element that toggles often. Use `v-if` for an element that is usually hidden or slow to render.
 
