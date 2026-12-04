@@ -18,7 +18,7 @@ const { rows = [] } = defineProps<{
   loading?: boolean
 }>()
 
-const model = defineModel<string[]>('selectedIds', { default: () => [] }) // returns a writable ref
+const model = defineModel<string[]>({ default: () => [] }) // returns a writable ref
 
 const query = shallowRef('')
 const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
@@ -43,10 +43,8 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
       <div class="milestone__title">
         {{ title }}
       </div>
-      <input
-        v-model="query"
-        class="milestone__search"
-      />
+
+      <input v-model="query" class="milestone__search" />
     </div>
 
     <div
