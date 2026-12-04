@@ -27,8 +27,12 @@ function isInsideDir(dir: string, path: string): boolean {
   return pathFromDir !== '' && !pathFromDir.startsWith('..') && !isAbsolute(pathFromDir)
 }
 
+function getLinkTarget(link: string): string {
+  return resolve(dirname(link), readlinkSync(link))
+}
+
 function isStaleLink(link: string): boolean {
-  const target = resolve(dirname(link), readlinkSync(link))
+  const target = getLinkTarget(link)
   return isInsideDir(skillsDir, target) && !existsSync(target)
 }
 
@@ -43,7 +47,7 @@ function removeStaleLinks(targetDir: string): void {
 
     try {
       unlinkSync(link)
-      console.log(`Removed: ${entry.name}`)
+      console.log(`Link removed: ${entry.name}`)
     }
     catch (e) {
       console.error(`Failed to remove ${entry.name}: ${e}`)
@@ -53,23 +57,36 @@ function removeStaleLinks(targetDir: string): void {
 }
 
 function linkSkills(targetDir: string): void {
+  let linkedCount = 0
+
   for (const name of getSkillNames()) {
     const link = join(targetDir, name)
-    if (lstatSync(link, { throwIfNoEntry: false })) {
-      console.log(`Skipped: ${name} already exists`)
+    const skillDir = join(skillsDir, name)
+    const stats = lstatSync(link, { throwIfNoEntry: false })
+
+    if (stats?.isSymbolicLink() && getLinkTarget(link) === skillDir) {
+      linkedCount++
+      continue
+    }
+
+    if (stats) {
+      console.log(`Skipped: ${name} exists and does not link to this repo`)
       continue
     }
 
     try {
       // 'junction' needs no admin rights on Windows and is ignored on other platforms
-      symlinkSync(join(skillsDir, name), link, 'junction')
-      console.log(`Linked: ${name}`)
+      symlinkSync(skillDir, link, 'junction')
+      linkedCount++
+      console.log(`Link added: ${name}`)
     }
     catch (e) {
       console.error(`Failed to link ${name}: ${e}`)
       process.exitCode = 1
     }
   }
+
+  console.log(`Linked count: ${linkedCount}`)
 }
 
 function run(): void {
