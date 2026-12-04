@@ -28,7 +28,7 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
 ## Template
 
 - Use a plain `<div>` with a BEM class for each block element. Keep native elements that behave differently, such as `<button>`, `<label>` and `<ul>`.
-- Put text on its own line inside the element.
+- Put text on its own line inside a block element. Text inside an inline element, such as `<strong>`, `<em>` or `<a>`, can stay on the same line.
 - Add a blank line between sibling blocks that are different parts of the layout. Add no blank line between siblings of the same kind.
 - Keep a self-closing element without content on one line.
 - Use `v-html` only for trusted content. Never use it for content from users.
