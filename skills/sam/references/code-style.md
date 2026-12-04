@@ -6,6 +6,10 @@ Rules for JavaScript and TypeScript.
 
 Always use `===` and `!==`.
 
+## Arrow functions
+
+Use an implicit return only for a short value on the same line as `=>`. Otherwise use a block body with `return`.
+
 ## Naming
 
 A boolean is affirmative and starts with `is` first (`isLoading`,`isAny*`, `isSome*`, `isAll*`, `isEvery*`), then `has`, `can` or `should`.
