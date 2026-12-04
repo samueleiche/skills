@@ -16,6 +16,8 @@ How to write an Agent Skill. Keep it simple, and give the agent freedom where mo
 - Leave out what the agent does well without being told.
 - Give checks as examples: "Look for what makes the next change hard, for example:".
 - Keep the rules that give the skill its value, such as who decides, what the agent must not see, and when to stop and wait.
+- State each rule as the direction to follow. Leave out the old way that a change corrected.
+- Indent code examples with 2 spaces.
 - Aim for about 30 to 50 lines.
 
 ## References
