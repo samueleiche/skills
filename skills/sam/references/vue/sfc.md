@@ -5,7 +5,7 @@ Write a component as one `.vue` file in the order script, template, style.
 ## Script
 
 - Use `<script setup lang="ts">`.
-- Destructure only the props that have defaults. Add a `...props` rest only when the script reads a prop without a default.
+- Use `const props = defineProps<...>()`. Destructure only when a prop has a default, and then only the props that have defaults. Add a `...props` rest only when the script reads a prop without a default.
 - Use `defineModel()` for `v-model`.
 - Use `ref()` for a primitive. Use `shallowRef()` for an object or array that needs no deep reactivity.
 - Use `useTemplateRef()`. The variable has the `Ref` suffix. The template attribute does not.
