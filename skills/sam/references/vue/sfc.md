@@ -9,6 +9,7 @@ Write a component as one `.vue` file in the order script, template, style.
 - Use `defineModel()` for `v-model`.
 - Use `ref()` for a primitive. Use `shallowRef()` for an object or array that needs no deep reactivity.
 - Use `useTemplateRef()`. The variable has the `Ref` suffix. The template attribute does not.
+- Use a shared composable, such as `createSharedComposable()`, when the page and the data composable must read the same state.
 
 ```vue
 <script setup lang="ts">
@@ -28,6 +29,7 @@ const modalRef = useTemplateRef('modal') // <Modal ref="modal" />
 ## Template
 
 - Use a plain `<div>` with a BEM class for each block element. Keep native elements that behave differently, such as `<button>`, `<label>` and `<ul>`.
+- Add no `aria-*`, `role=` or sr-only markup. Native elements are still preferred.
 - Put text on its own line inside a block element. Text inside an inline element, such as `<strong>`, `<em>` or `<a>`, can stay on the same line.
 - Add a blank line between sibling blocks that are different parts of the layout. Add no blank line between siblings of the same kind.
 - Keep a self-closing element without content on one line.

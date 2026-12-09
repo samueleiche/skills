@@ -3,12 +3,12 @@ name: sam
 description: Sam's opinionated conventions for TypeScript and Vue code, code comments, writing and Agent Skills. Use when you write, change or review TypeScript, Vue components, composables, Pinia stores or their tests, when you write code comments or docs, or when you write a skill.
 metadata:
   author: Sam
-  version: "2026.12.02"
+  version: "2026.12.09"
 ---
 
 Follow the conventions of the project first. Use these preferences where the project has none. Read the reference for the topic you work on.
 
-- [code-style](references/code-style.md): equality, arrow functions and naming in JavaScript and TypeScript.
+- [code-style](references/code-style.md): equality, arrow functions, type casts, naming and file names in JavaScript and TypeScript.
 - [vue](references/vue.md): single-file components, tests and debugging.
 - [code-comments](references/code-comments.md): when to write a comment and what it says.
 - [writing](references/writing.md): no preambles, Simplified Technical English and choices.
