@@ -8,7 +8,13 @@ Always use `===` and `!==`.
 
 ## Arrow functions
 
-Use an implicit return only for a short value on the same line as `=>`. Otherwise use a block body with `return`.
+Use an implicit return only for a short value on the same line as `=>`. Otherwise use a block body with `return`. This includes a body that wraps to the next line or needs parentheses, such as a ternary in a `computed`.
+
+```ts
+const note = computed(() => {
+	return isDone.value ? $gettext('Done') : undefined
+})
+```
 
 ## Type casts
 
