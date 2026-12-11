@@ -1,6 +1,6 @@
 # Writing
 
-Rules for all text written to Sam: responses, summaries, questions and docs.
+Rules for all text written to Sam: responses, summaries, questions, docs and code comments.
 
 Skip preambles and closing recaps. Start with the answer.
 
