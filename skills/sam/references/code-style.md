@@ -6,9 +6,11 @@ Rules for JavaScript and TypeScript.
 
 Always use `===` and `!==`.
 
-## Arrow functions
+## Functions
 
-Use an implicit return only for a short value on the same line as `=>`. Otherwise use a block body with `return`. This includes a body that wraps to the next line or needs parentheses, such as a ternary in a `computed`.
+Prefer a `function` declaration to a multi-line arrow function in a `const`.
+
+In an arrow function, use an implicit return only for a short value on the same line as `=>`. Otherwise use a block body with `return`. This includes a body that wraps to the next line or needs parentheses, such as a ternary in a `computed`.
 
 ```ts
 const note = computed(() => {
