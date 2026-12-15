@@ -11,6 +11,7 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 | [blind-review](skills/blind-review/SKILL.md) | Reviews a diff with independent agents |
 | [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR |
 | [pr-description](skills/pr-description/SKILL.md) | Writes a PR body |
+| [slice-commits](skills/slice-commits/SKILL.md) | Slices the working tree into structured commits |
 | [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names |
 | [better-prompt](skills/better-prompt/SKILL.md) | Turns a vague request into a clear prompt |
 | [brainstorm](skills/brainstorm/SKILL.md) | Brainstorms ideas in rounds that learn from your verdicts |
