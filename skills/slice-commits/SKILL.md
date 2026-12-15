@@ -11,6 +11,8 @@ Split unrelated changes into separate commits. Each commit is atomic: one logica
 - Group related changes into logical units.
 - Stage one unit at a time, and give a commit message for it. Then wait for the user to commit and ask for the next unit.
 
+Look at the status and the log before each unit, because the user can have changed, staged or committed something.
+
 Write a short commit message that follows the recent commits and the preferences of the user.
 
 A change that the user asks for between units applies to the entire working tree, the unstaged files too. Then stage its parts that belong to the staged unit.
