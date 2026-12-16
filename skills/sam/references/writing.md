@@ -1,6 +1,6 @@
 # Writing
 
-Rules for all text written to Sam: responses, summaries, questions, docs and code comments.
+Rules for all text written to the user: responses, summaries, questions, docs and code comments.
 
 Skip preambles and closing recaps. Start with the answer.
 
@@ -14,3 +14,6 @@ Skip preambles and closing recaps. Start with the answer.
 
 Label alternatives `(a)`, `(b)`, `(c)`, each on its own line. Make the recommendation `(a)`.
 
+## Copyable text
+
+Put text meant to be pasted elsewhere, such as a review comment or a reply, in a `markdown` code block fenced with four backticks. The text can then contain code blocks of its own.
