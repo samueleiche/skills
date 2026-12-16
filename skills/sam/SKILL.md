@@ -11,5 +11,5 @@ Follow the conventions of the project first. Use these preferences where the pro
 - [code-style](references/code-style.md): equality, functions, type casts, naming and file names in JavaScript and TypeScript.
 - [vue](references/vue.md): single-file components, tests and debugging.
 - [code-comments](references/code-comments.md): when to write a comment, what it says and forbidden patterns.
-- [writing](references/writing.md): no preambles, Simplified Technical English, choices and copyable text.
+- [writing](references/writing.md): no preambles, Simplified Technical English, choices, user communication style and copyable text.
 - [skill-style](references/skill-style.md): how to write an Agent Skill.
