@@ -16,4 +16,4 @@ Label alternatives `(a)`, `(b)`, `(c)`, each on its own line. Make the recommend
 
 ## Copyable text
 
-Put text meant to be pasted elsewhere, such as a review comment or a reply, in a `markdown` code block fenced with four backticks. The text can then contain code blocks of its own.
+Put text meant to be pasted elsewhere, such as a draft review comment, reply, PR description or commit message, in a `markdown` code block fenced with four backticks. The text can then contain code blocks of its own.
