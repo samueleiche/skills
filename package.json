@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "link-skills": "node scripts/link-skills.ts",
+    "link-skills": "node scripts/linkSkills.ts",
+    "link-rules": "node scripts/linkRules.ts",
     "type-check": "tsc"
   },
   "devDependencies": {

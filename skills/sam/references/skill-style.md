@@ -29,5 +29,3 @@ How to write an Agent Skill. Keep it simple, and give the agent freedom where mo
 
 - Check the existing skills for overlap, and extend one when it fits.
 - If the repo lists its skills, add a row of a few words.
-
-Write the text by the rules in [writing](writing.md).

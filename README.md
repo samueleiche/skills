@@ -18,7 +18,7 @@ For work on a codebase.
 | [slice-commits](skills/slice-commits/SKILL.md) | Slices the working tree into structured commits |
 | [pr-description](skills/pr-description/SKILL.md) | Writes a PR body |
 | [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR |
-| [sam](skills/sam/SKILL.md) | My coding, writing and skill conventions, updated as I go |
+| [sam](skills/sam/SKILL.md) | My coding and skill conventions, updated as I go |
 
 ### Productivity
 
@@ -30,6 +30,14 @@ For any work, with or without code.
 | [better-prompt](skills/better-prompt/SKILL.md) | Turns a vague request into a clear prompt |
 | [wait-what](skills/wait-what/SKILL.md) | Restates a confusing message in plain words |
 
+## Rules
+
+Claude loads these in every session, for all projects.
+
+| File | What it covers |
+|------|----------------|
+| [writing-style](rules/writing-style.md) | How Claude writes replies, docs, comments and text for others |
+
 ## Install
 
 Link all skills:
@@ -39,7 +47,13 @@ npm run link-skills                                   # for all projects, into ~
 npm run link-skills -- ~/my-project/.claude/skills    # for one project
 ```
 
-The links point to this repo, so a `git pull` updates the skills. Run the command again after a skill is added, renamed or removed.
+Link the rules for all projects, into `~/.claude/rules/sam`:
+
+```bash
+npm run link-rules
+```
+
+The links point to this repo, so a `git pull` updates the skills and the rules. Run `link-skills` again after a skill is added, renamed or removed.
 
 ## Use
 

@@ -1,10 +1,10 @@
-import { existsSync, lstatSync, mkdirSync, readdirSync, readlinkSync, symlinkSync, unlinkSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, unlinkSync } from 'node:fs'
 import { homedir } from 'node:os'
-import { dirname, isAbsolute, join, relative, resolve } from 'node:path'
+import { isAbsolute, join, relative, resolve } from 'node:path'
 import process from 'node:process'
+import { getLinkTarget, linkDir } from './linkDir.ts'
 
-const root = join(import.meta.dirname, '..')
-const skillsDir = join(root, 'skills')
+const skillsDir = join(import.meta.dirname, '..', 'skills')
 
 function expandHome(path: string): string {
   return path.replace(/^~(?=$|[/\\])/, homedir())
@@ -25,10 +25,6 @@ function getSkillNames(): string[] {
 function isInsideDir(dir: string, path: string): boolean {
   const pathFromDir = relative(dir, path)
   return pathFromDir !== '' && !pathFromDir.startsWith('..') && !isAbsolute(pathFromDir)
-}
-
-function getLinkTarget(link: string): string {
-  return resolve(dirname(link), readlinkSync(link))
 }
 
 function isStaleLink(link: string): boolean {
@@ -57,43 +53,11 @@ function removeStaleLinks(targetDir: string): void {
 }
 
 function linkSkills(targetDir: string): void {
-  let linkedCount = 0
-
-  for (const name of getSkillNames()) {
-    const link = join(targetDir, name)
-    const skillDir = join(skillsDir, name)
-    const stats = lstatSync(link, { throwIfNoEntry: false })
-
-    if (stats?.isSymbolicLink() && getLinkTarget(link) === skillDir) {
-      linkedCount++
-      continue
-    }
-
-    if (stats) {
-      console.log(`Skipped: ${name} exists and does not link to this repo`)
-      continue
-    }
-
-    try {
-      // 'junction' needs no admin rights on Windows and is ignored on other platforms
-      symlinkSync(skillDir, link, 'junction')
-      linkedCount++
-      console.log(`Link added: ${name}`)
-    }
-    catch (e) {
-      console.error(`Failed to link ${name}: ${e}`)
-      process.exitCode = 1
-    }
-  }
-
-  console.log(`Linked count: ${linkedCount}`)
-}
-
-function run(): void {
-  const targetDir = getTargetDir(process.argv[2])
   mkdirSync(targetDir, { recursive: true })
   removeStaleLinks(targetDir)
-  linkSkills(targetDir)
+
+  const linkedNames = getSkillNames().filter(name => linkDir(join(skillsDir, name), join(targetDir, name)))
+  console.log(`Linked skills: ${linkedNames.length}`)
 }
 
-run()
+linkSkills(getTargetDir(process.argv[2]))

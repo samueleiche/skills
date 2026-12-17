@@ -1,6 +1,6 @@
-# Writing
+# Writing Style
 
-Rules for all text written to the user: responses, summaries, questions, docs and code comments.
+Rules for all text that you write: responses, summaries, questions, docs and code comments.
 
 Skip preambles and closing recaps. Start with the answer.
 
@@ -14,9 +14,9 @@ Skip preambles and closing recaps. Start with the answer.
 
 Label alternatives `(a)`, `(b)`, `(c)`, each on its own line. Make the recommendation `(a)`.
 
-## User communication style
+## Text that the user sends to others
 
-This is the style for text that the user sends to others. Write review comments or replies as instructions or verifiable claims. A statement gives the reader more context than a question, so the answer is more useful. For example:
+Write review comments or replies as instructions or verifiable claims. A statement gives the reader more context than a question, so the answer is more useful. For example:
 
 - "Move this function to ..."
 - "Remove the ..."
