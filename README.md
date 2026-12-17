@@ -4,25 +4,52 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 
 ## Skills
 
+### Engineering
+
+For work on a codebase.
+
 | Skill | What it does |
 |-------|--------------|
 | [align-plan](skills/align-plan/SKILL.md) | Aligns on a plan before work starts |
+| [track-status](skills/track-status/SKILL.md) | Keeps a plan and a status file that any session can continue from |
 | [align-struct](skills/align-struct/SKILL.md) | Reviews the structure of a feature against its goal |
+| [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names for variables, functions and files |
 | [blind-review](skills/blind-review/SKILL.md) | Reviews a diff with independent agents |
-| [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR |
-| [pr-description](skills/pr-description/SKILL.md) | Writes a PR body |
 | [slice-commits](skills/slice-commits/SKILL.md) | Slices the working tree into structured commits |
-| [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names |
+| [pr-description](skills/pr-description/SKILL.md) | Writes a PR body |
+| [pr-review](skills/pr-review/SKILL.md) | Reviews another developer's PR |
+| [sam](skills/sam/SKILL.md) | My coding, writing and skill conventions, updated as I go |
+
+### Productivity
+
+For any work, with or without code.
+
+| Skill | What it does |
+|-------|--------------|
+| [brainstorm](skills/brainstorm/SKILL.md) | Brainstorms ideas in rounds that learn from your verdicts |
 | [better-prompt](skills/better-prompt/SKILL.md) | Turns a vague request into a clear prompt |
 | [wait-what](skills/wait-what/SKILL.md) | Restates a confusing message in plain words |
-| [brainstorm](skills/brainstorm/SKILL.md) | Brainstorms ideas in rounds that learn from your verdicts |
-| [sam](skills/sam/SKILL.md) | My coding, writing and skill conventions, updated as I go |
 
 ## Install
 
-Copy or link a skill folder into `~/.claude/skills/` for all projects, or into `.claude/skills/` of one project. Then run it as `/<name>`, for example `/pr-review <PR URL>`.
+Link all skills:
 
-To link all skills into `~/.claude/skills/`, run `npm run link-skills`, or `npm run link-skills -- <folder>` for another folder. Run it again after you add, rename or remove a skill.
+```bash
+npm run link-skills                                   # for all projects, into ~/.claude/skills
+npm run link-skills -- ~/my-project/.claude/skills    # for one project
+```
+
+The links point to this repo, so a `git pull` updates the skills. Run the command again after a skill is added, renamed or removed.
+
+## Use
+
+Type `/` and the name of the skill in Claude Code:
+
+```
+/pr-review <PR URL>
+```
+
+Claude also starts most skills by itself when your request matches the description.
 
 ## My Principles
 
