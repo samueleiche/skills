@@ -27,6 +27,8 @@ Compare each finding with the base branch and state the baseline. Drop a finding
 
 ## Report
 
+Link each `file:line` to its line in the PR changes on GitHub: `<PR URL>/files#diff-<SHA-256 of the file path>R<line>`, or `L<line>` for the base side. If the line is not in the diff, link to the file at the head commit and say so.
+
 ### Step 1: the overview
 
 Give one numbered list of the findings, one line each: label, `file:line` and the claim. Sort bugs first, then by severity. Below it, list my own review requests that the head commit does not have, and the threads with no reply. Give no details yet. Then stop and wait for me to discard findings.
