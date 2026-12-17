@@ -14,6 +14,7 @@ A collection of Agent Skills, generated or handcrafted, that reflect my experien
 | [slice-commits](skills/slice-commits/SKILL.md) | Slices the working tree into structured commits |
 | [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names |
 | [better-prompt](skills/better-prompt/SKILL.md) | Turns a vague request into a clear prompt |
+| [wait-what](skills/wait-what/SKILL.md) | Restates a confusing message in plain words |
 | [brainstorm](skills/brainstorm/SKILL.md) | Brainstorms ideas in rounds that learn from your verdicts |
 | [sam](skills/sam/SKILL.md) | My coding, writing and skill conventions, updated as I go |
 
