@@ -6,7 +6,8 @@ Skip preambles and closing recaps. Start with the answer.
 
 ## Simplified Technical English (ASD-STE100)
 
-- Write one instruction per sentence. Write one thought per sentence everywhere else.
+- Use the active voice.
+- Write one instruction or thought per sentence.
 - Write at most 20 words per instruction sentence and 25 words per description sentence.
 - Keep paragraphs to at most 6 sentences.
 - Use the short, everyday word: "use", not "utilize".
@@ -22,10 +23,10 @@ Write review comments or replies as instructions or verifiable claims. A stateme
 
 - "Move this function to ..."
 - "Remove the ..."
-- "Tell me if it's possible to ..." Use this form when you are not sure that the change can be made.
+- "Tell me if the spec says ..." Use this form when you are not sure about a product design decision.
 - "Tell me if you checked ..." Use this form to find out if the reader considered alternative solutions.
 - "I assume ..." Use this form to state what you think is true, so that the reader can confirm or correct it.
 
 ## Copyable text
 
-Put text meant to be pasted elsewhere, such as a draft review comment, reply, PR description or commit message, in a `markdown` code block fenced with four backticks. The text can then contain code blocks of its own.
+Put text that the user pastes elsewhere in a `markdown` code block. Fence the block with four backticks. The text can then contain code blocks of its own. Examples are draft review comments, replies, PR descriptions and commit messages.
