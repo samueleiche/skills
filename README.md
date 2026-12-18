@@ -12,6 +12,7 @@ For work on a codebase.
 |-------|--------------|
 | [align-plan](skills/align-plan/SKILL.md) | Aligns on a plan before work starts |
 | [track-status](skills/track-status/SKILL.md) | Keeps a plan and a status file that any session can continue from |
+| [show-status](skills/show-status/SKILL.md) | Reports where the work stands |
 | [align-struct](skills/align-struct/SKILL.md) | Reviews the structure of a feature against its goal |
 | [suggest-name](skills/suggest-name/SKILL.md) | Suggests better names for variables, functions and files |
 | [blind-review](skills/blind-review/SKILL.md) | Reviews a diff with independent agents |
