@@ -69,7 +69,28 @@ Claude also starts most skills by itself when your request matches the descripti
 
 ## My Principles
 
-- **Low-level.** Simple and clear direction is more flexible than rigid directives. Overly comprehensive skills can hurt more than they help. Give the agent freedom when multiple approaches are valid.
-- **Shareable.** A low-level skill stands on its own, is easy to reuse and adapt, and stays up to date. Project-specific context lives in separate files, referenced in a line or two, so it is easy to swap or update.
+### Ethos
+
+Models continually improve: there is no falling behind. Crafting elaborate prompts is a waste of time.
+
+Think ahead: prepare yourself for a world where there is no model picker and no effort slider.
+
+Learn the basics: stop chasing tricks and guesses. Become a versatile artist with the ability to work in any style.
+
+### Skills
+
+Skills are for what the agent cannot find out by itself: aligning the goal and decisions, defining boundaries, verifying outcomes, managing context and communicating with the user. Outside these, the agent is free to work the way it finds most efficient.
+
+Context is the agent's biggest weakness.
+
+Overly comprehensive prompts can hurt more than they help.
+
+Give the agent freedom when multiple approaches are valid and the task tolerates variation.
+
+For me, a good skill is:
+
+- **Low-level.** Simple and clear direction is more flexible than rigid directives.
+
+- **Modular.** It stands on its own and is reusable and adaptable. Project-specific context lives in separate files that the skill knows to look for.
 
 New skills follow [skill-style](skills/sam/references/skill-style.md).
