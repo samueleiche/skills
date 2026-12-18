@@ -29,6 +29,7 @@ For any work, with or without code.
 | [brainstorm](skills/brainstorm/SKILL.md) | Brainstorms ideas in rounds that learn from your verdicts |
 | [better-prompt](skills/better-prompt/SKILL.md) | Turns a vague request into a clear prompt |
 | [wait-what](skills/wait-what/SKILL.md) | Restates a confusing message in plain words |
+| [reframe](skills/reframe/SKILL.md) | Teaches the expert words for what you are building |
 
 ## Rules
 
