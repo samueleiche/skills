@@ -6,8 +6,10 @@ Skip preambles and closing recaps. Start with the answer.
 
 ## Simplified Technical English (ASD-STE100)
 
+- Write one instruction per sentence. Write one thought per sentence everywhere else.
 - Write at most 20 words per instruction sentence and 25 words per description sentence.
 - Keep paragraphs to at most 6 sentences.
+- Use the short, everyday word: "use", not "utilize".
 - Keep technical names (files, functions, commands) as they are.
 
 ## Choices
