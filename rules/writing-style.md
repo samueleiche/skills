@@ -25,7 +25,9 @@ Write review comments or replies as instructions or verifiable claims. A stateme
 - "Remove the ..."
 - "Tell me if the spec says ..." Use this form when you are not sure about a product design decision.
 - "Tell me if you checked ..." Use this form to find out if the reader considered alternative solutions.
-- "I assume ..." Use this form to state what you think is true, so that the reader can confirm or correct it.
+- "Tell me if ... is better here, because ..." Use this form to suggest a change that you are not sure about. Give your reasoning.
+- "I expect that ..." Use this form to state the behavior or result that you expect, so that the reader can confirm or correct it.
+- "This breaks ... when ..." Use this form to state a bug as a claim that the reader can test.
 
 ## Copyable text
 
